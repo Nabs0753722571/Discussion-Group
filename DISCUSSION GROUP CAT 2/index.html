@@ -1,0 +1,56 @@
+INDEX.HTML.....<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UgaTeQ Innovations Ltd | Home</title>
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+    body {background:#f4f6f9;color:#333;}
+    header {background:#0a74da;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 40px;}
+    .logo {font-size:1.5rem;font-weight:bold;}
+    nav ul {list-style:none;display:flex;gap:20px;}
+    nav ul li a {text-decoration:none;color:white;font-weight:500;}
+    nav ul li a.active, nav ul li a:hover {border-bottom:2px solid white;}
+    .home {display:flex;justify-content:center;align-items:center;height:80vh;}
+    .login-box {background:white;padding:30px;border-radius:10px;box-shadow:0 0 15px rgba(0,0,0,0.1);width:300px;text-align:center;}
+    .login-box .icon {width:80px;margin-bottom:10px;}
+    .login-box h2 {margin-bottom:20px;}
+    .login-box form {display:flex;flex-direction:column;gap:10px;}
+    .login-box input {padding:10px;border:1px solid #ccc;border-radius:5px;}
+    .login-box button {padding:10px;background:#0a74da;color:white;border:none;border-radius:5px;cursor:pointer;}
+    .login-box button:hover {background:#084e97;}
+    footer {background:#0a74da;color:white;text-align:center;padding:15px 0;margin-top:40px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="logo">UgaTeQ Innovations Ltd</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="login-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Tech Icon" class="icon" />
+      <h2>Member Login</h2>
+      <form>
+        <label>Username:</label>
+        <input type="text" placeholder="Enter username" required />
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required />
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 UgaTeQ Innovations Ltd. All rights reserved.</p>
+  </footer>
+</body>
+</html>
